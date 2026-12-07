@@ -1,1 +1,271 @@
-hellow world
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جواد خاکی | برنامه‌نویس و علاقه‌مند به دنیای کامپیوتر</title>
+  <meta name="description" content="وب‌سایت شخصی جواد خاکی؛ برنامه‌نویس و علاقه‌مند به دنیای کامپیوتر، نرم‌افزار، فناوری و توسعه وب. مشاهده مهارت‌ها، پروژه‌ها و فعالیت‌ها." />
+  <meta name="keywords" content="جواد خاکی, برنامه نویس, علاقه‌مند کامپیوتر, برنامه نویسی وب, توسعه نرم افزار, HTML, CSS, JavaScript, PHP, React" />
+  <meta name="author" content="جواد خاکی" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#f7f0e7" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:title" content="جواد خاکی | برنامه‌نویس و علاقه‌مند به کامپیوتر" />
+  <meta property="og:description" content="ایده‌ها را به تجربه‌های دیجیتال کاربردی تبدیل می‌کنم." />
+  <meta property="og:image" content="https://javadkhaki.ir/og-image.jpg" />
+  <meta property="og:url" content="https://javadkhaki.ir/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://javadkhaki.ir/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Vazirmatn', 'sans-serif'] },
+          colors: {
+            cream: '#f7f0e7', paper: '#fffaf4', ink: '#29231f',
+            muted: '#82766d', orange: '#ed8b52', apricot: '#f6b78d',
+            peach: '#f9d9c4', sand: '#ead9c8', teal: '#9dc9bc'
+          },
+          boxShadow: {
+            soft: '0 24px 70px rgba(89, 64, 43, .10)',
+            card: '0 12px 35px rgba(89, 64, 43, .08)'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * { scroll-behavior: smooth; }
+    body { font-family: 'Vazirmatn', sans-serif; background:#f7f0e7; color:#29231f; }
+    .glass { background:rgba(255,250,244,.78); backdrop-filter: blur(18px); border:1px solid rgba(255,255,255,.82); }
+    .hero-art { background: radial-gradient(circle at 75% 20%, #ffe6d4 0 12%, transparent 36%), linear-gradient(140deg,#f7c7a8 0%,#f4b58c 35%,#d9b8a9 67%,#b7cfc4 100%); }
+    .grain { position:relative; isolation:isolate; overflow:hidden; }
+    .grain:after { content:""; position:absolute; inset:0; pointer-events:none; opacity:.12; z-index:-1; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E"); }
+    .orb { filter: blur(1px); box-shadow: inset -10px -12px 20px rgba(117,72,48,.12), inset 8px 8px 20px rgba(255,255,255,.7), 0 18px 35px rgba(120,76,49,.16); }
+    .project-card { transition:transform .25s ease, box-shadow .25s ease; }
+    .project-card:hover { transform:translateY(-5px); box-shadow:0 20px 45px rgba(89,64,43,.13); }
+    .progress-fill { transition:width .8s ease; }
+    .nav-link { transition:color .2s ease; }
+    .nav-link:hover { color:#ed8b52; }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after {scroll-behavior:auto!important;transition:none!important;} }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"جواد خاکی",
+    "jobTitle":"برنامه‌نویس",
+    "description":"برنامه‌نویس و علاقه‌مند به دنیای کامپیوتر، نرم‌افزار و فناوری",
+    "knowsAbout":["HTML","CSS","JavaScript","PHP","Tailwind CSS","React","jQuery","Git","GitHub"],
+    "url":"javadkhaki.ir"
+  }
+  </script>
+</head>
+<body>
+  <div id="root">
+    <main class="min-h-screen flex items-center justify-center p-6">
+      <p class="text-stone-500">در حال بارگذاری صفحه…</p>
+    </main>
+  </div>
+
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel">
+    const { useEffect, useMemo, useState } = React;
+
+    const CONFIG = {
+      name: "جواد خاکی",
+      role: "برنامه‌نویس و علاقه‌مند به دنیای کامپیوتر",
+      githubUsername: "javadkhakii",
+      email: "javadkhaki@gmail.com",
+      location: "ایران",
+      donation: {
+        title: "برای ادامه مسیر و ساخت ابزارهای بهتر",
+        description: "با حمایت شما می‌توانم زمان و منابع بیشتری برای توسعه پروژه‌های متن‌باز و رایگان اختصاص بدهم.",
+        raised: 2750000,
+        goal: 5000000,
+        currency: "تومان",
+        supporters: 18
+      }
+    };
+
+    // برنامه‌نویسی وب یکی از حوزه‌های فعالیت در کنار علاقه‌مندی‌های گسترده‌تر کامپیوتری است.
+    const skills = [
+      { name: "python" , level : "متوسط" , width: "50%" , icon : "Py"},
+      { name:"HTML & CSS", level:"پیشرفته", width:"92%", icon:"</>" },
+      { name:"JavaScript", level:"خوب", width:"82%", icon:"JS" },
+      { name:"PHP", level:"خوب", width:"78%", icon:"PHP" },
+      { name:"Tailwind CSS", level:"خوب", width:"88%", icon:"TW" },
+    ];
+
+    function githubproject (){
+      return [
+        { name:"ابزارها و رابط‌های وب", description:"مجموعه‌ای از ابزارهای سبک و کاربردی با تمرکز بر تجربه کاربری و عملکرد مناسب.", language:"JavaScript", html_url:"https://github.com/" },
+        { name:"پروژه‌های PHP و API", description:"تمرین‌ها و پروژه‌های بک‌اند با PHP، کار با API و پایگاه داده SQLite.", language:"PHP", html_url:"https://github.com/" },
+        { name:"قالب‌ها و کامپوننت‌های رابط کاربری", description:"صفحه‌ها و اجزای واکنش‌گرا با HTML، CSS و Tailwind CSS.", language:"HTML", html_url:"https://github.com/" }
+      ];
+    }
+    
+    const fallbackProjects = githubproject();
+
+    const formatMoney = n => new Intl.NumberFormat('fa-IR').format(n);
+    const Icon = ({name, size=20}) => {
+      const paths = {
+        arrow: <><path d="M7 17 17 7M7 7h10v10"/></>,
+        github: <><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></>,
+        mail: <><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></>,
+        code: <><path d="m16 18 6-6-6-6M8 6l-6 6 6 6m6-16-4 20"/></>,
+        heart: <><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></>,
+        external: <><path d="M14 3h7v7m0-7L10 14"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></>,
+        menu: <><path d="M4 7h16M4 12h16M4 17h16"/></>
+      };
+      return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
+    };
+
+    function App() {
+      const [projects, setProjects] = useState([]);
+      const [loading, setLoading] = useState(true);
+      const [menuOpen, setMenuOpen] = useState(false);
+      const percent = Math.min(100, Math.round(CONFIG.donation.raised / CONFIG.donation.goal * 100));
+
+      useEffect(() => {
+        const username = CONFIG.githubUsername.trim();
+        if (!username || username === "javadkhakii") {
+          setProjects(fallbackProjects); setLoading(false); return;
+        }
+        fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=updated&per_page=6`)
+          .then(r => { if (!r.ok) throw new Error("GitHub API error"); return r.json(); })
+          .then(data => setProjects(data.filter(repo => !repo.fork).slice(0,6).map(repo => ({
+            name: repo.name,
+            description: repo.description || "برای این مخزن هنوز توضیحی ثبت نشده است.",
+            language: repo.language || "متفرقه",
+            html_url: repo.html_url,
+            stars: repo.stargazers_count,
+            updated: repo.updated_at
+          }))))
+          .catch(() => setProjects(fallbackProjects))
+          .finally(() => setLoading(false));
+      }, []);
+
+      const nav = [["خانه","#home"],["مهارت‌ها","#skills"],["پروژه‌ها","#projects"],["حمایت","#donate"]];
+      return (
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-7 lg:px-10 py-5 sm:py-8">
+          <header className="glass rounded-[28px] shadow-card px-5 sm:px-8 py-4 flex items-center justify-between sticky top-3 z-30">
+            <a href="#home" className="flex items-center gap-3" aria-label="صفحه اصلی">
+              <span className="w-10 h-10 rounded-2xl bg-orange text-white grid place-items-center font-extrabold text-lg">ج</span>
+              <span className="font-extrabold text-lg">{CONFIG.name}<small className="block text-[10px] text-muted font-medium tracking-wide">PROGRAMMER & TECH ENTHUSIAST</small></span>
+            </a>
+            <nav className="hidden md:flex items-center gap-8 text-sm font-medium" aria-label="ناوبری اصلی">
+              {nav.map(([label,href])=><a className="nav-link" href={href} key={href}>{label}</a>)}
+            </nav>
+            <a href={`mailto:${CONFIG.email}`} className="hidden sm:inline-flex items-center gap-2 rounded-full bg-ink text-white px-5 py-3 text-sm hover:bg-orange transition">ارتباط با من <Icon name="arrow" size={16}/></a>
+            <button onClick={()=>setMenuOpen(!menuOpen)} className="md:hidden p-2 rounded-xl bg-white/70" aria-label="باز کردن منو"><Icon name="menu"/></button>
+            {menuOpen && <nav className="absolute top-[72px] right-4 left-4 glass rounded-2xl p-4 grid gap-4 shadow-soft md:hidden">{nav.map(([label,href])=><a onClick={()=>setMenuOpen(false)} href={href} key={href}>{label}</a>)}</nav>}
+          </header>
+
+          <main>
+            <section id="home" className="grid lg:grid-cols-[1.05fr_.95fr] gap-7 mt-7 lg:mt-9">
+              <div className="glass rounded-[34px] shadow-soft p-7 sm:p-10 lg:p-12 flex flex-col justify-center min-h-[510px]">
+                <span className="text-orange font-semibold text-sm mb-5 flex items-center gap-2"><span className="w-7 h-px bg-orange"></span>سلام، خوش اومدی به وب‌سایت من</span>
+                <h1 className="text-[2.4rem] sm:text-5xl lg:text-[3.55rem] leading-[1.35] font-extrabold tracking-tight">من <span className="text-orange">{CONFIG.name}</span> هستم؛<br/>برنامه‌نویس و علاقه‌مند به کامپیوتر<span className="text-orange">.</span></h1>
+                <p className="text-muted leading-8 mt-6 max-w-xl">به برنامه‌نویسی و کشف دنیای گسترده کامپیوتر علاقه دارم؛ از توسعه نرم‌افزار و برنامه‌نویسی وب گرفته تا کار با ابزارها، فناوری‌های جدید و ساخت پروژه‌های کاربردی. دوست دارم همیشه چیزهای تازه یاد بگیرم و ایده‌ها را به واقعیت تبدیل کنم.</p>
+                <div className="flex flex-wrap gap-3 mt-8">
+                  <a href="#projects" className="inline-flex items-center gap-3 rounded-full bg-gradient-to-l from-orange to-[#f4b18b] text-white px-6 py-3.5 font-semibold shadow-lg shadow-orange/20 hover:-translate-y-0.5 transition">دیدن پروژه‌ها <Icon name="arrow" size={17}/></a>
+                  <a href="#skills" className="inline-flex items-center gap-2 rounded-full bg-white/80 border border-white px-6 py-3.5 font-semibold hover:bg-white transition">مهارت‌های من</a>
+                </div>
+                <div className="grid grid-cols-3 gap-3 mt-10 pt-7 border-t border-orange/10">
+                  {[["حوزه اصلی","برنامه‌نویسی"],["علاقه‌مندی","دنیای کامپیوتر"],["رویکرد","یادگیری و ساختن"]].map(([a,b])=><div key={a}><span className="text-xs text-muted block">{a}</span><strong className="text-sm sm:text-base mt-1 block">{b}</strong></div>)}
+                </div>
+              </div>
+              <div className="hero-art grain rounded-[34px] min-h-[400px] lg:min-h-[510px] relative overflow-hidden flex items-center justify-center">
+                <div className="absolute top-8 right-8 text-white/80 text-xs tracking-[.25em]">PROGRAMMER / TECH ENTHUSIAST</div>
+                <div className="absolute inset-0 opacity-30" style={{backgroundImage:"radial-gradient(#fff 1px, transparent 1px)",backgroundSize:"19px 19px",maskImage:"linear-gradient(130deg,black,transparent 65%)"}}></div>
+                <div className="relative w-[76%] max-w-[390px] aspect-[.88] rounded-[30px] bg-white/35 backdrop-blur-md border border-white/60 shadow-2xl rotate-[-4deg] p-5 sm:p-7">
+                  <div className="flex justify-between items-center text-white/90 text-xs"><span>PERSONAL PORTFOLIO</span><span>✳</span></div>
+                  <div className="mt-12 text-white">
+                    <div className="text-sm opacity-80">Curiosity meets code</div>
+                    <div className="text-4xl sm:text-5xl font-extrabold leading-tight mt-2">Explore.<br/>Code. Create.</div>
+                  </div>
+                  <div className="absolute bottom-7 right-7 left-7 flex justify-between items-end text-white">
+                    <div><div className="text-xs opacity-80">EXPLORE · CODE · CREATE</div><div className="font-bold mt-1">{CONFIG.name}</div></div>
+                    <div className="orb w-14 h-14 rounded-full bg-gradient-to-br from-white to-orange/60"></div>
+                  </div>
+                </div>
+                <div className="absolute bottom-8 left-8 glass rounded-2xl px-4 py-3 shadow-card"><span className="text-xs text-muted">همیشه در حال</span><strong className="block text-sm">ساختن و یادگرفتن ✦</strong></div>
+              </div>
+            </section>
+
+            <section id="skills" className="mt-7 glass rounded-[34px] shadow-soft p-7 sm:p-10">
+              <div className="flex flex-wrap justify-between items-end gap-4 mb-8">
+                <div><span className="text-orange text-sm font-semibold">WHAT I DO</span><h2 className="text-2xl sm:text-3xl font-extrabold mt-2">مهارت‌ها و ابزارهای من</h2></div>
+                <p className="text-muted text-sm leading-7 max-w-md">مهارت‌ها و ابزارهایی که در مسیر برنامه‌نویسی و تجربه‌کردن حوزه‌های مختلف کامپیوتر دنبال می‌کنم.</p>
+              </div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {skills.map((s,i)=><article key={s.name} className="bg-white/75 border border-white rounded-[23px] p-5 hover:-translate-y-1 transition">
+                  <div className="flex items-center justify-between"><span className="w-11 h-11 rounded-2xl bg-[#fae5d6] text-orange font-extrabold grid place-items-center text-sm">{s.icon}</span><span className="text-xs text-muted">{s.level}</span></div>
+                  <h3 className="font-bold mt-4">{s.name}</h3>
+                  <div className="h-2 bg-[#f0e6dc] rounded-full mt-4 overflow-hidden"><div className="h-full rounded-full bg-gradient-to-l from-orange to-[#f5c29f]" style={{width:s.width}}></div></div>
+                </article>)}
+              </div>
+              <p className="text-xs text-muted mt-5">* سطح مهارت‌ها به‌صورت تقریبی نمایش داده شده و قابل ویرایش است.</p>
+            </section>
+
+            <section id="projects" className="mt-7 glass rounded-[34px] shadow-soft p-7 sm:p-10">
+              <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
+                <div><span className="text-orange text-sm font-semibold">SELECTED WORK</span><h2 className="text-2xl sm:text-3xl font-extrabold mt-2">پروژه‌های گیت‌هاب</h2><p className="text-muted text-sm mt-3">آخرین مخازن عمومی من در گیت‌هاب.</p></div>
+                <a href={`https://github.com/${CONFIG.githubUsername}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold hover:text-orange">مشاهده گیت‌هاب <Icon name="external" size={16}/></a>
+              </div>
+              {loading ? <div className="text-center text-muted py-12">در حال دریافت پروژه‌ها…</div> :
+                <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
+                  {projects.length ? projects.map((p,i)=><article className="project-card bg-white/80 border border-white rounded-[25px] p-6 flex flex-col min-h-[220px]" key={p.html_url+p.name}>
+                    <div className="flex justify-between items-center"><span className="w-10 h-10 rounded-xl bg-[#fae5d6] text-orange grid place-items-center"><Icon name="code"/></span><span className="text-xs text-muted">0{i+1}</span></div>
+                    <h3 className="font-extrabold text-lg mt-5 break-words">{p.name}</h3>
+                    <p className="text-sm text-muted leading-7 mt-2 flex-1">{p.description}</p>
+                    <div className="flex justify-between items-center border-t border-orange/10 pt-4 mt-5"><span className="text-xs bg-[#f7eee5] rounded-full px-3 py-1.5">{p.language}</span><a href={p.html_url} target="_blank" rel="noopener noreferrer" aria-label={`مشاهده پروژه ${p.name}`} className="text-orange"><Icon name="arrow"/></a></div>
+                  </article>) : <p className="text-muted col-span-full text-center py-10">مخزن عمومی‌ای برای نمایش پیدا نشد.</p>}
+                </div>
+              }
+              <p className="text-xs text-muted mt-5">اطلاعات پروژه‌ها از API عمومی گیت‌هاب دریافت می‌شود.</p>
+            </section>
+
+            <section id="donate" className="mt-7 grid lg:grid-cols-[1fr_.8fr] gap-6">
+              <div className="rounded-[34px] bg-ink text-white p-8 sm:p-10 shadow-soft relative overflow-hidden">
+                <div className="absolute -left-16 -top-20 w-64 h-64 rounded-full bg-orange/20 blur-3xl"></div>
+                <div className="relative">
+                  <span className="text-orange text-sm font-semibold">SUPPORT MY WORK</span>
+                  <h2 className="text-2xl sm:text-3xl font-extrabold mt-3">{CONFIG.donation.title}</h2>
+                  <p className="text-white/65 leading-8 mt-4 max-w-xl">{CONFIG.donation.description}</p>
+                  <a href={`mailto:${CONFIG.email}?subject=${encodeURIComponent("حمایت از پروژه‌ها")}`} className="inline-flex items-center gap-2 rounded-full bg-orange text-white px-6 py-3.5 font-bold mt-7 hover:bg-[#f3a474] transition">حمایت از من <Icon name="heart" size={17}/></a>
+                </div>
+              </div>
+              <div className="glass rounded-[34px] p-7 sm:p-9 shadow-soft flex flex-col justify-center">
+                <div className="flex justify-between items-center gap-3"><span className="text-sm font-bold">وضعیت حمایت مالی</span><span className="text-xs text-orange bg-[#fae5d6] rounded-full px-3 py-1.5">در حال جمع‌آوری</span></div>
+                <div className="mt-7 flex items-end gap-2"><strong className="text-3xl sm:text-4xl font-extrabold text-orange">{formatMoney(CONFIG.donation.raised)}</strong><span className="text-sm text-muted mb-1">{CONFIG.donation.currency}</span></div>
+                <div className="flex justify-between text-xs text-muted mt-2"><span>جمع‌آوری‌شده</span><span>هدف: {formatMoney(CONFIG.donation.goal)} {CONFIG.donation.currency}</span></div>
+                <div className="h-3 rounded-full bg-[#eee2d6] overflow-hidden mt-4"><div className="progress-fill h-full rounded-full bg-gradient-to-l from-orange to-[#f6c19e]" style={{width:percent+"%"}}></div></div>
+                <div className="flex justify-between items-center mt-3"><strong className="text-orange text-sm">{formatMoney(percent)}٪ تکمیل‌شده</strong><span className="text-xs text-muted">{formatMoney(CONFIG.donation.supporters)} حامی</span></div>
+                <div className="border-t border-orange/10 mt-7 pt-5 flex justify-between text-sm"><span className="text-muted">مانده تا هدف</span><strong>{formatMoney(Math.max(0,CONFIG.donation.goal-CONFIG.donation.raised))} {CONFIG.donation.currency}</strong></div>
+              </div>
+            </section>
+          </main>
+
+          <footer className="mt-7 glass rounded-[30px] shadow-card p-6 sm:px-9 sm:py-7">
+            <div className="flex flex-col sm:flex-row justify-between items-center gap-5">
+              <div className="text-center sm:text-right"><a href="#home" className="font-extrabold text-lg">{CONFIG.name}<span className="text-orange">.</span></a><p className="text-xs text-muted mt-1">ساخته‌شده با علاقه به برنامه‌نویسی، فناوری و دنیای کامپیوتر.</p></div>
+              <div className="flex items-center gap-3"><a href={`https://github.com/${CONFIG.githubUsername}`} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white grid place-items-center hover:text-orange transition" aria-label="گیت‌هاب"><Icon name="github"/></a><a href={`mailto:${CONFIG.email}`} className="w-10 h-10 rounded-full bg-white grid place-items-center hover:text-orange transition" aria-label="ایمیل"><Icon name="mail"/></a></div>
+              <div className="text-xs text-muted">© {new Date().getFullYear()} تمام حقوق محفوظ است.</div>
+            </div>
+          </footer>
+        </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>
